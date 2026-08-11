@@ -1,0 +1,65 @@
+slots:
+  - "08:00"
+  - "08:30"
+  - "09:00"
+  - "09:30"
+  - "10:00"
+  - "10:30"
+  - "11:00"
+  - "11:30"
+
+clinicians:
+  - id: "Dr-Amina"
+    specialty: "general"
+  - id: "Dr-Bekele"
+    specialty: "general"
+  - id: "Dr-Chaltu"
+    specialty: "cardiology"
+
+rooms:
+  - id: "Room-1"
+  - id: "Room-2"
+
+# Synthetic requests only. Priority is a scheduling weight from 1 to 5, not a
+# clinical diagnosis. latest_slot is an inclusive zero-based start index.
+requests:
+  - id: "REQ-001"
+    specialty: "general"
+    duration: 2
+    earliest_slot: 0
+    latest_slot: 3
+    priority: 2
+    no_show_probability: 0.10
+  - id: "REQ-002"
+    specialty: "cardiology"
+    duration: 2
+    earliest_slot: 1
+    latest_slot: 5
+    priority: 5
+    no_show_probability: 0.05
+  - id: "REQ-003"
+    specialty: "general"
+    duration: 1
+    earliest_slot: 0
+    latest_slot: 6
+    priority: 1
+    no_show_probability: 0.20
+  - id: "REQ-004"
+    specialty: "general"
+    duration: 3
+    earliest_slot: 2
+    latest_slot: 5
+    priority: 4
+    no_show_probability: 0.08
+  - id: "REQ-005"
+    specialty: "cardiology"
+    duration: 1
+    earliest_slot: 0
+    latest_slot: 7
+    priority: 3
+    no_show_probability: 0.15
+
+reward:
+  waiting_weight: 0.08
+  defer_penalty: 0.8
+
