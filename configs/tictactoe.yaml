@@ -1,0 +1,5 @@
+simulations: 1000
+exploration_constant: 1.41421356237
+tree_reuse: true
+random_seed: 42
+
